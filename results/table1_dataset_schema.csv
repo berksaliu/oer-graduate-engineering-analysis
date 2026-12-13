@@ -1,0 +1,117 @@
+column,dtype,non_null,missing_pct,unique_values
+Which of the following best describes your organisation?,str,198,0.0,6
+Which of the following best describes your organisation? | Other (please specify),str,21,89.39,1
+In what country is your organisation based?,str,198,0.0,29
+How long have you been involved in Open Education (OE)?,str,149,24.75,6
+In which department is your role based? | Library,str,109,44.95,1
+In which department is your role based? | Education and Teaching services,str,22,88.89,1
+In which department is your role based? | Technology and Information Services,str,13,93.43,1
+In which department is your role based? | Faculty,str,12,93.94,1
+In which department is your role based? | Policy Office,str,5,97.47,1
+In which department is your role based? | Other (please specify),str,10,94.95,1
+"Which departments, other than your own, are involved in OE in your institution? | None of the above",str,16,91.92,1
+"Which departments, other than your own, are involved in OE in your institution? | Library",str,60,69.7,1
+"Which departments, other than your own, are involved in OE in your institution? | Education and Teaching services",str,73,63.13,1
+"Which departments, other than your own, are involved in OE in your institution? | Technology and Information Services",str,45,77.27,1
+"Which departments, other than your own, are involved in OE in your institution? | Faculty",str,49,75.25,1
+"Which departments, other than your own, are involved in OE in your institution? | Policy Office",str,18,90.91,1
+"Which departments, other than your own, are involved in OE in your institution? | Other (please specify)",str,19,90.4,1
+What role does your department take in OE in your organisation?,str,147,25.76,5
+What role does your department take in OE in your organisation? | Other (please specify),str,12,93.94,1
+What Open Education services do you provide? | None of the above,str,6,96.97,1
+What Open Education services do you provide? | Advice on copyright and open licensing,str,104,47.47,1
+What Open Education services do you provide? | Collection management / dealing with education publishers and aggregators,str,45,77.27,1
+What Open Education services do you provide? | Course pack provision,str,19,90.4,1
+What Open Education services do you provide? | Creation of open textbooks,str,39,80.3,1
+What Open Education services do you provide? | Data curation & interoperability,str,37,81.31,1
+What Open Education services do you provide? | Discovery services,str,49,75.25,1
+What Open Education services do you provide? | Information literacy,str,91,54.04,1
+What Open Education services do you provide? | Knowledge exchange,str,61,69.19,1
+What Open Education services do you provide? | OER co-creation,str,41,79.29,1
+"What Open Education services do you provide? | OER provision (evaluation, selection, etc) to complement courses",str,24,87.88,1
+What Open Education services do you provide? | Management & storage service (e.g. repositories),str,71,64.14,1
+What Open Education services do you provide? | Metadata to index digital resources,str,54,72.73,1
+What Open Education services do you provide? | Participatory design,str,13,93.43,1
+What Open Education services do you provide? | Training / Education,str,83,58.08,1
+What Open Education services do you provide? | Other (please specify),str,17,91.41,1
+What level of skills does your department have in these areas? | Advice on copyright and open licensing,str,95,52.02,3
+What level of skills does your department have in these areas? | Collection management / dealing with education publishers and aggregators,str,40,79.8,3
+What level of skills does your department have in these areas? | Course pack provision,str,19,90.4,3
+What level of skills does your department have in these areas? | Creation of open textbooks,str,36,81.82,3
+What level of skills does your department have in these areas? | Data curation & interoperability,str,32,83.84,3
+What level of skills does your department have in these areas? | Discovery services,str,46,76.77,4
+What level of skills does your department have in these areas? | Information literacy,str,83,58.08,3
+What level of skills does your department have in these areas? | Knowledge exchange,str,56,71.72,3
+What level of skills does your department have in these areas? | OER co-creation,str,40,79.8,3
+"What level of skills does your department have in these areas? | OER provision (evaluation, selection, etc) to complement courses",str,22,88.89,3
+What level of skills does your department have in these areas? | Management & storage service (e.g. repositories),str,66,66.67,4
+What level of skills does your department have in these areas? | Metadata to index digital resources,str,49,75.25,3
+What level of skills does your department have in these areas? | Participatory design,str,13,93.43,3
+What level of skills does your department have in these areas? | Training / Education,str,78,60.61,3
+What level of skills does your department have in these areas? | [Insert text from Other],str,16,91.92,2
+"For areas where skills are limited or absent, what are the main reasons? | None of the above",str,6,96.97,1
+"For areas where skills are limited or absent, what are the main reasons? | Lack of staff",str,62,68.69,1
+"For areas where skills are limited or absent, what are the main reasons? | Lack of training",str,39,80.3,1
+"For areas where skills are limited or absent, what are the main reasons? | Not a current priority",str,54,72.73,1
+"For areas where skills are limited or absent, what are the main reasons? | Skills provided elsewhere in the organisation",str,27,86.36,1
+"For areas where skills are limited or absent, what are the main reasons? | Outsourced externally",str,7,96.46,1
+"For areas where skills are limited or absent, what are the main reasons? | Other (please specify)",str,12,93.94,1
+Does your organisation have a policy that addresses OE in any way?,str,134,32.32,5
+"Is your organisation’s OE policy part of a larger, overarching internal policy, or is it a standalone policy dedicated to OE?",str,57,71.21,4
+"Is your organisation’s OE policy part of a larger, overarching internal policy, or is it a standalone policy dedicated to OE? | Other (please specify)",str,8,95.96,1
+"Does your organisation have a formal task force, committee or other entity with an Open Education focus?",str,133,32.83,3
+At what level in the organisation is the task force? | Institutional level,str,24,87.88,1
+At what level in the organisation is the task force? | Library level,str,16,91.92,1
+At what level in the organisation is the task force? | Departmental level,str,8,95.96,1
+At what level in the organisation is the task force? | Other (please specify),str,4,97.98,1
+Which departments are involved in the task force or committee? | Library,str,32,83.84,1
+Which departments are involved in the task force or committee? | Education and Teaching Support Services,str,26,86.87,1
+Which departments are involved in the task force or committee? | Technology and Information Services,str,23,88.38,1
+Which departments are involved in the task force or committee? | Faculty,str,17,91.41,1
+Which departments are involved in the task force or committee? | Policy Office,str,13,93.43,1
+Which departments are involved in the task force or committee? | Other (please specify),str,5,97.47,1
+Is the task force solely focused on Open Education or does it have a broader remit?,str,38,80.81,4
+Is the task force solely focused on Open Education or does it have a broader remit? | Other (please specify),str,2,98.99,1
+"How many FTE (full time equivalent) staff members are dedicated to working on OE in your department/library? Please do not include work on Open Access, Open Scholarship or Open Science. We will ask about connections to these areas later in the survey. If you cannot give a precise answer, please provide a reasonable estimate.",object,130,34.34,6
+"Does your organisation have a grant programme or seed funding that supports the creation, search, reuse, repurpose, and adaptation of OER and their use in didactic activities as part of OEP?This might be a programme dedicated to OE work or a broader scheme supporting educational innovation and / or excellence.",str,130,34.34,3
+From which budget or budgets does funding for OE come? | Library budget,str,50,74.75,1
+From which budget or budgets does funding for OE come? | Other institutional budget,str,40,79.8,1
+From which budget or budgets does funding for OE come? | A national or regional project or programme,str,27,86.36,1
+From which budget or budgets does funding for OE come? | A European project,str,13,93.43,1
+"From which budget or budgets does funding for OE come? | Other (please specify; For example: partnering with other institutions, joining a European University Alliance, etc.)",str,19,90.4,1
+"Are OE, OER and/or OEP rewarded or recognised in your organisation, whether formally or informally?",str,130,34.34,5
+"Are OE, OER and/or OEP rewarded or recognised in your organisation, whether formally or informally? | Other (please specify)",str,10,94.95,1
+"What recognition and reward mechanisms does your organisation use to promote OE, OER and / or OEP? | None of the above",str,1,99.49,1
+"What recognition and reward mechanisms does your organisation use to promote OE, OER and / or OEP? | Promotion or career progression criteria",str,12,93.94,1
+"What recognition and reward mechanisms does your organisation use to promote OE, OER and / or OEP? | Internal grants or funding",str,9,95.45,1
+"What recognition and reward mechanisms does your organisation use to promote OE, OER and / or OEP? | Awards or prizes",str,6,96.97,1
+"What recognition and reward mechanisms does your organisation use to promote OE, OER and / or OEP? | Workload allocation",str,2,98.99,1
+"What recognition and reward mechanisms does your organisation use to promote OE, OER and / or OEP? | Informal recognition",str,11,94.44,1
+"What recognition and reward mechanisms does your organisation use to promote OE, OER and / or OEP? | Other (please specify)",str,3,98.48,1
+How are reward mechanisms for OE related to other reward mechanisms in your institution? | None of the above,str,2,98.99,1
+How are reward mechanisms for OE related to other reward mechanisms in your institution? | Dedicated mechanisms for Open Education,str,4,97.98,1
+How are reward mechanisms for OE related to other reward mechanisms in your institution? | Part of broader Open Science mechanism,str,9,95.45,1
+How are reward mechanisms for OE related to other reward mechanisms in your institution? | Part of broader Education mechanism,str,13,93.43,1
+How are reward mechanisms for OE related to other reward mechanisms in your institution? | Other (please specify),str,2,98.99,1
+"We are interested in understanding how Open Education is connected to other open approaches in different institutions, through our Connecting The Opens programme. To what extent are Open Education and Open Science connected in your organisation’s strategy, policy or practice?",str,125,36.87,6
+"We are interested in understanding how Open Education is connected to other open approaches in different institutions, through our Connecting The Opens programme. To what extent are Open Education and Open Science connected in your organisation’s strategy, policy or practice? | Other (please specify)",str,5,97.47,1
+"In which areas, if any, do you see the strongest connection between Open Education and Open Science in your organisation? | None of the above",str,4,97.98,1
+"In which areas, if any, do you see the strongest connection between Open Education and Open Science in your organisation? | Institutional strategy or policy",str,37,81.31,1
+"In which areas, if any, do you see the strongest connection between Open Education and Open Science in your organisation? | Staff roles, services and/or support structures",str,43,78.28,1
+"In which areas, if any, do you see the strongest connection between Open Education and Open Science in your organisation? | Skills development and/or training",str,44,77.78,1
+"In which areas, if any, do you see the strongest connection between Open Education and Open Science in your organisation? | Teaching and/or learning practices",str,38,80.81,1
+"In which areas, if any, do you see the strongest connection between Open Education and Open Science in your organisation? | Research dissemination and/or communication",str,29,85.35,1
+"In which areas, if any, do you see the strongest connection between Open Education and Open Science in your organisation? | Reward, recognition and/or incentive structures",str,10,94.95,1
+"In which areas, if any, do you see the strongest connection between Open Education and Open Science in your organisation? | Equity, inclusion and/or access to knowledge",str,26,86.87,1
+"In which areas, if any, do you see the strongest connection between Open Education and Open Science in your organisation? | Partnerships, networks and/or collaborative projects",str,34,82.83,1
+"In which areas, if any, do you see the strongest connection between Open Education and Open Science in your organisation? | Other (please specify)",str,3,98.48,1
+How much would the following help your organisation strengthen the connection between Open Education and Open Science? | A clearer institutional policy / strategy or stronger leadership support,str,86,56.57,4
+How much would the following help your organisation strengthen the connection between Open Education and Open Science? | Better alignment across departments or services,str,87,56.06,4
+How much would the following help your organisation strengthen the connection between Open Education and Open Science? | More funding or dedicated resources,str,87,56.06,3
+"How much would the following help your organisation strengthen the connection between Open Education and Open Science? | More guidance, examples or evidence of benefit and value",str,89,55.05,4
+How much would the following help your organisation strengthen the connection between Open Education and Open Science? | Better recognition and reward mechanisms,str,90,54.55,4
+How much would the following help your organisation strengthen the connection between Open Education and Open Science? | More staff or dedicated roles to support this work,str,88,55.56,4
+How much would the following help your organisation strengthen the connection between Open Education and Open Science? | More staff development or training,str,90,54.55,3
+How much would the following help your organisation strengthen the connection between Open Education and Open Science? | More opportunities for collaboration internally,str,88,55.56,4
+How much would the following help your organisation strengthen the connection between Open Education and Open Science? | More opportunities for collaboration externally,str,87,56.06,4
+How much would the following help your organisation strengthen the connection between Open Education and Open Science? | Other (please specify),str,3,98.48,1

@@ -1,0 +1,5 @@
+Hypothesis_Test,Test,Group1_N_Median_IQR,Group2_N_Median_IQR,Statistic,p_value
+OER Service Breadth: Technical vs. Comprehensive Universities,Mann-Whitney U,"n=14, Med=4.0, Mean=4.50","n=132, Med=3.0, Mean=3.48",1063.0,0.34717
+OER Service Breadth: OE Policy (Yes vs. No),Mann-Whitney U,"n=36, Med=7.0, Mean=7.19","n=41, Med=4.0, Mean=4.32",1119.5,9e-05
+OER Service Breadth: OER Seed Funding/Grants (Yes vs. No),Mann-Whitney U,"n=29, Med=7.0, Mean=6.55","n=74, Med=5.0, Mean=5.26",1321.0,0.06798
+Association: Institutional OE Policy x Recognition/Rewards,Chi-square (dof=16),Total valid N=130,Contingency table,88.023,0.0
